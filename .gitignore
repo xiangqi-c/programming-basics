@@ -1,0 +1,22 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.out
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# 编辑器与工具目录
+.vscode/
+.idea/
+.workbuddy/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
